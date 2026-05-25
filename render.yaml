@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: voicehire-backend
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 3001
+      - key: NODE_ENV
+        value: production
